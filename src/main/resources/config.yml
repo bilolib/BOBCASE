@@ -1,0 +1,26 @@
+language: en
+options:
+  sounds:
+    enabled: true
+    tick: stone_button
+    win: pling
+    scratch: lever
+    volume: 1.0
+  announcements:
+    enabled: false
+    threshold: 5.0
+  security:
+    daily-limit: 0
+    offhand: true
+    creative: true
+  worlds:
+    restricted: false
+    allowed: []
+  logs:
+    enabled: true
+  advanced:
+    preview: true
+    mob-drops: true
+    block-drops: true
+  theme:
+    global: personal
