@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub Repository" />
   </a>
   <a href="https://github.com/BiloliB/BOBCASE/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/badge/License-MIT--NC-blue" alt="License" />
+    <img src="https://img.shields.io/badge/License-MIT-blue" alt="License" />
   </a>
 </p>
 
