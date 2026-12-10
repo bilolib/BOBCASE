@@ -292,3 +292,16 @@ Always back up your configuration and database before updating, and test new ver
 <p align="center"><strong>Create. Customize. Reward.</strong></p>
 <p align="center"><em>More Than Just Crates.</em></p>
 <p align="center">Developed by BiloliB</p>
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
+
+- Free for personal and commercial use.
+- Modification and redistribution are permitted.
+- Copyright and license notices must be preserved.
+- Third-party content remains subject to its respective licenses.
+
+© 2025-2026 BiloliB
