@@ -4,17 +4,23 @@
 
 
 
-</p>
-
 <p align="center">
   <a href="https://github.com/BiloliB/BOBCASE">
     <img src="https://img.shields.io/badge/GitHub-Source-black?logo=github" alt="GitHub Repository" />
   </a>
   <a href="https://github.com/BiloliB/BOBCASE/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/badge/License-MIT-blue" alt="License" />
+    <img src="https://img.shields.io/badge/License-MIT--NC-blue" alt="License" />
+  </a>
+  <a href="https://github.com/bilolib/BOBCASE/releases/tag/example-crates">
+    <img src="https://img.shields.io/badge/Download-Example%20Crates-2ea44f?logo=github&logoColor=white" alt="Download Example Crates" />
+  </a>
+  <img src="https://img.shields.io/badge/Java-25-orange" alt="Java 25" />
+  <a href="https://papermc.io/">
+    <img src="https://img.shields.io/badge/Platform-Paper-blue" alt="Paper" />
   </a>
 </p>
-
+  
+</p>
   <p align="center">
   <strong><em>Free • Fully Customizable • GUI-Based • Multi-Language</em></strong>
 </p>
@@ -225,6 +231,28 @@ Most configuration tasks can be completed directly through the graphical interfa
 
 You're ready to go!
 
+## 📦 Example Crates
+
+Don't want to create your crates from scratch?
+
+Download our ready-to-use collection of 42 example crates
+with 713 rewards and customize them to suit your server.
+
+<p align="center">
+  <a href="https://github.com/bilolib/BOBCASE/releases/tag/example-crates">
+    <img src="https://img.shields.io/badge/Download-Example%20Crates-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Example Crates from GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://cdn.modrinth.com/data/cached_images/aa3d47ed4f430379d019da244276729ef5ae3add.png" width="50%" alt="Example Crates" />
+</p>
+
+
+**Compatibility:** BOBCASE v1.1.1
+
+**Warning:** Back up your existing database before replacing it.
+
 ---
 
 ## 📸 Screenshots & GIFs
@@ -292,16 +320,3 @@ Always back up your configuration and database before updating, and test new ver
 <p align="center"><strong>Create. Customize. Reward.</strong></p>
 <p align="center"><em>More Than Just Crates.</em></p>
 <p align="center">Developed by BiloliB</p>
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-- Free for personal and commercial use.
-- Modification and redistribution are permitted.
-- Copyright and license notices must be preserved.
-- Third-party content remains subject to its respective licenses.
-
-© 2025-2026 BiloliB
